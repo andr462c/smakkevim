@@ -47,7 +47,7 @@ return {
       ensure_installed = {
         -- Tooling (not lsp)
         "tree-sitter-cli",
-        -- language server binary used by blink-copilot (not an nvim LSP client)
+        -- Copilot language server, used by sidekick for next edit suggestions
         "copilot-language-server",
       }
     }

@@ -1,6 +1,13 @@
 return {
   "neovim/nvim-lspconfig",
   config = function()
+    vim.lsp.config('markdown_oxide', {
+      capabilities = {
+        -- lets the server notice notes created or changed on disk
+        workspace = { didChangeWatchedFiles = { dynamicRegistration = true } },
+      },
+    })
+
     vim.lsp.config('lua_ls', {
       settings = {
         Lua = {

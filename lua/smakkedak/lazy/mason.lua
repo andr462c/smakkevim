@@ -27,8 +27,8 @@ return {
         -- Rust
         "rust_analyzer",
 
-        -- Markdown (cross-file links need a .marksman.toml or .git in the notes root)
-        "marksman",
+        -- Markdown (cross-file links need a .moxide.toml or .git in the notes root)
+        "markdown_oxide",
 
         -- Other
         "lua_ls",

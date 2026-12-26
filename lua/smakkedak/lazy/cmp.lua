@@ -13,6 +13,8 @@ return {
   ---@type blink.cmp.Config
   opts = {
     signature = { enabled = true },
+    -- use Neovim's own command-line completion (see wildmode in setting.lua)
+    cmdline = { enabled = false },
     -- 'default' (recommended) for mappings similar to built-in completions (C-y to accept)
     -- 'super-tab' for mappings similar to vscode (tab to accept)
     -- 'enter' for enter to accept

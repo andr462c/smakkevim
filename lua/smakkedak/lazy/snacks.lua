@@ -5,6 +5,8 @@ return {
   opts = {
     picker = {},
     explorer = {},
+    -- inline images need a terminal with the Kitty graphics protocol (Kitty, Ghostty)
+    image = { enabled = true },
   },
   keys = {
     -- Top Pickers & Explorer

@@ -63,6 +63,8 @@ local maps = {
   { "<leader>g]",  ":Gitsigns nav_hunk next<CR>",             desc = "Navigate to next git chunk" },
   { "<leader>g[",  ":Gitsigns nav_hunk prev<CR>",             desc = "Navigate to prev git chunk" },
   { "<leader>gy",  copy_git_hash,                             desc = "Copy commit hash at cursor" },
+  -- Markdown
+  { "<leader>m",   ":RenderMarkdown buf_toggle<CR>",          desc = "Toggle markdown rendering" },
   -- Change window size
   { "<A-K>",       ":resize +4<CR>",                          desc = "Increase window height",  silent = true },
   { "<A-J>",       ":resize -4<CR>",                          desc = "Decrease window height",  silent = true },
@@ -78,8 +80,6 @@ local maps = {
   { "<C-j>",       "<C-w>j",                                                                             desc = "Go to Lower Window" },
   { "<C-k>",       "<C-w>k",                                                                             desc = "Go to Upper Window" },
   { "<C-l>",       "<C-w>l",                                                                             desc = "Go to Right Window" },
-  -- Markdown
-  { '<C-m>', ':MarkdownPreviewToggle<CR>', desc = "Toggle markdown preview"},
 }
 
 for _, m in ipairs(maps) do

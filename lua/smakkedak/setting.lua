@@ -27,3 +27,6 @@ vim.opt.laststatus = 3  -- Sets a single global statusline at the bottom
 vim.opt.cmdheight = 0   -- Hides the command line when not in use
 
 vim.diagnostic.config({ virtual_text = true })
+
+vim.opt.wildmenu = true
+vim.opt.wildmode = "longest:list"
